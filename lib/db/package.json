@@ -1,0 +1,29 @@
+{
+  "name": "@workspace/db",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./schema": "./src/schema/index.ts"
+  },
+  "scripts": {
+    "migrate:project-interviews": "node ./scripts/migrate-guided-prompt-monitor.mjs ../migrations/0004_project_interviews.sql",
+    "migrate:evidence-feedback": "node ./scripts/migrate-guided-prompt-monitor.mjs ../migrations/0003_evidence_feedback.sql",
+    "migrate:project-evidence": "node ./scripts/migrate-guided-prompt-monitor.mjs ../migrations/0002_project_evidence.sql",
+    "migrate:guided-prompt-monitor": "node ./scripts/migrate-guided-prompt-monitor.mjs",
+    "push": "drizzle-kit push --config ./drizzle.config.ts",
+    "push-force": "drizzle-kit push --force --config ./drizzle.config.ts"
+  },
+  "dependencies": {
+    "drizzle-orm": "catalog:",
+    "drizzle-zod": "^0.8.3",
+    "pg": "^8.22.0",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@types/node": "catalog:",
+    "@types/pg": "^8.20.0",
+    "drizzle-kit": "^0.31.10"
+  }
+}

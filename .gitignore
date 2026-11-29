@@ -1,0 +1,97 @@
+# See https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files for more about ignoring files.
+
+# compiled output
+dist
+tmp
+out-tsc
+*.tsbuildinfo
+.expo
+.expo-shared
+/generated-artifacts/
+
+# dependencies
+node_modules
+
+# IDEs and editors
+/.idea
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# IDE - VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# misc
+/.sass-cache
+/connect.lock
+/coverage
+/libpeerconnection.log
+npm-debug.log
+yarn-error.log
+testem.log
+/typings
+
+# System Files
+.DS_Store
+Thumbs.db
+
+.cursor/rules/nx-rules.mdc
+.github/instructions/nx.instructions.md
+
+# Replit
+.cache/
+.local/
+/data/raw/
+/data/processed/
+
+# Docker 환경변수 (시크릿 포함 — 절대 커밋 금지)
+.env
+.env.local
+.config/
+
+# Public sharing exclusions. Local files are preserved.
+.env.*
+!.env.example
+!.env.local.example
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.local.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.log
+logs/
+*.sqlite
+*.sqlite3
+*.db
+*.db-shm
+*.db-wal
+*.dump
+*.backup
+*.bak
+/backups/
+/backup/
+/pgdata/
+/postgres-data/
+/uploads/
+/attached_assets/
+/screenshots/
+/.agents/
+/.codex/
+/.aws/
+/data/reports/
+/docs/CAREER_DASHBOARD_IMPLEMENTATION.md
+/docs/CAREER_REPORT_IMPLEMENTATION.md
+/docs/DEMO_READINESS.md
+/scripts/seed-companies.mjs
+/data/**/*.sql
+/backups/**/*.sql
